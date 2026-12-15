@@ -53,7 +53,7 @@ const ContactMe = () => {
             <div className="flex flex-col gap-4 py-2 border-t border-b border-white/10">
               {/* Location */}
               <a
-                href="https://maps.google.com/?q=Rajahmundry,+Andhra+Pradesh,+India"
+                href="https://maps.google.com/?q=Hyderabad,+Telangana,+India"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3.5 group/item cursor-pointer w-fit"
@@ -63,7 +63,7 @@ const ContactMe = () => {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[10px] text-slate-500 font-semibold uppercase tracking-wider font-mono">Location</span>
-                  <span className="text-xs md:text-sm text-slate-300 group-hover/item:text-white transition-colors border-b border-dotted border-white/20">Rajahmundry, India</span>
+                  <span className="text-xs md:text-sm text-slate-300 group-hover/item:text-white transition-colors border-b border-dotted border-white/20">Hyderabad, India</span>
                 </div>
               </a>
 
