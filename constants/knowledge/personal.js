@@ -1,9 +1,9 @@
 export const personalDetails = `
 # Personal Details: Surya Abothula
 
-**Role:** NLP/AI Engineer
+**Role:** AI/LLM Engineer
 **Location:** Hyderabad, India (Available for Remote and Hybrid roles)
-**Current Status:** Transitioning from an NLP/AI Engineer Intern to a Full-Time role based on outstanding performance.
+**Current Status:** Working full-time as an AI/LLM Engineer at SproutsAI.
 
 **Roles Seeking:**
 Surya is currently seeking full-time opportunities in:

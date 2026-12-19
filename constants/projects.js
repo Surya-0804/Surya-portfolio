@@ -1,12 +1,12 @@
 export const projects = [
   {
-    src: '/projects/Spendlytic1.png',
+    src: '/projects/ContractLens.png',
     title: 'Contract Lens',
     description:
       'Full-stack AI contract analyzer with PDF clause extraction, 1–5 risk scoring, contradiction detection, word-level redlines, and grounded chat Q&A. Built with a FastAPI + LangChain pipeline (SSE streaming) and React/TypeScript UI.',
     tags: ['FastAPI', 'LangChain', 'React', 'TypeScript', 'PyMuPDF'],
     github: 'https://github.com/Surya-0804/contract-analyzer',
-    link: 'https://github.com/Surya-0804/contract-analyzer',
+    link: 'https://contract-lens-dun.vercel.app/',
     featured: true,
   },
   {
