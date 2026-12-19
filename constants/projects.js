@@ -1,6 +1,16 @@
 export const projects = [
   {
     src: '/projects/Spendlytic1.png',
+    title: 'Contract Lens',
+    description:
+      'Full-stack AI contract analyzer with PDF clause extraction, 1–5 risk scoring, contradiction detection, word-level redlines, and grounded chat Q&A. Built with a FastAPI + LangChain pipeline (SSE streaming) and React/TypeScript UI.',
+    tags: ['FastAPI', 'LangChain', 'React', 'TypeScript', 'PyMuPDF'],
+    github: 'https://github.com/Surya-0804/contract-analyzer',
+    link: 'https://github.com/Surya-0804/contract-analyzer',
+    featured: true,
+  },
+  {
+    src: '/projects/Spendlytic1.png',
     title: 'QEventGraph',
     description:
       'Event-graph observability framework for quantum programs enabling non-intrusive execution replay. Built dual-relationship graph model (NEXT + QUBIT_DEP) processing 1000+ events with O(n) complexity. Full-stack system with FastAPI + Neo4j backend and interactive React/Cytoscape.js frontend.',

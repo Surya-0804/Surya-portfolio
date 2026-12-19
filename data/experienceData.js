@@ -10,7 +10,7 @@ export const experienceData = [
     location: 'Remote, India',
     roles: [
       {
-        title: 'Machine Learning Engineer - AI/NLP',
+        title: 'AI/LLM Engineer',
         type: 'Full-time',
         typeColor: 'emerald',
         date: 'Apr 2026 - Present · 7 mos',
@@ -42,7 +42,7 @@ export const experienceData = [
         ]
       },
       {
-        title: 'NLP/AI Engineer Intern',
+        title: 'AI/LLM Engineer Intern',
         type: 'Internship',
         typeColor: 'blue',
         date: 'Jun 2025 - Mar 2026 · 10 mos',
